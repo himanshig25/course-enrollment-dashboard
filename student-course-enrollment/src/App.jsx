@@ -1,6 +1,6 @@
 import { BrowserRouter, Routes, Route, Link } from "react-router-dom";
-
-
+import Courses from "./pages/Courses";
+import Dashboard from "./pages/Dashboard";
 function App() {
   return (
     <BrowserRouter>
